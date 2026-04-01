@@ -1,0 +1,1 @@
+# peredacha-statisticheskogo-massiva-v-kachestve-parametra-fynkcii
